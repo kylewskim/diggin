@@ -1,0 +1,50 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Helper functions
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isGoalMember(goalId) {
+      return isSignedIn() && 
+        firestore.get(/databases/(default)/documents/goals/$(goalId)).data.members.hasAny([request.auth.uid]);
+    }
+
+    function isGoalOwner(goalId) {
+      return isSignedIn() && 
+        firestore.get(/databases/(default)/documents/goals/$(goalId)).data.ownerId == request.auth.uid;
+    }
+
+    // Images storage
+    match /images/{goalId}/{imageId} {
+      allow read: if isSignedIn() && (
+        isGoalMember(goalId) || isGoalOwner(goalId)
+      );
+      
+      allow write: if isSignedIn() && (
+        isGoalMember(goalId) || isGoalOwner(goalId)
+      ) && request.resource.size < 10 * 1024 * 1024; // 10MB limit
+      
+      allow delete: if isSignedIn() && (
+        isGoalMember(goalId) || isGoalOwner(goalId)
+      );
+    }
+
+    // Thumbnails storage
+    match /thumbs/{goalId}/{thumbId} {
+      allow read: if isSignedIn() && (
+        isGoalMember(goalId) || isGoalOwner(goalId)
+      );
+      
+      allow write: if isSignedIn() && (
+        isGoalMember(goalId) || isGoalOwner(goalId)
+      ) && request.resource.size < 2 * 1024 * 1024; // 2MB limit
+      
+      allow delete: if isSignedIn() && (
+        isGoalMember(goalId) || isGoalOwner(goalId)
+      );
+    }
+  }
+}
+

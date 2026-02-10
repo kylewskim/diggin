@@ -1,0 +1,695 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AC779C2D2EB808FC000794DB /* FirebaseAI in Frameworks */ = {isa = PBXBuildFile; productRef = AC779C2C2EB808FC000794DB /* FirebaseAI */; };
+		AC779C2F2EB808FC000794DB /* FirebaseAILogic in Frameworks */ = {isa = PBXBuildFile; productRef = AC779C2E2EB808FC000794DB /* FirebaseAILogic */; };
+		AC779C312EB808FC000794DB /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = AC779C302EB808FC000794DB /* FirebaseAnalytics */; };
+		AC779C332EB808FC000794DB /* FirebaseAnalyticsCore in Frameworks */ = {isa = PBXBuildFile; productRef = AC779C322EB808FC000794DB /* FirebaseAnalyticsCore */; };
+		AC779C352EB808FC000794DB /* FirebaseAnalyticsIdentitySupport in Frameworks */ = {isa = PBXBuildFile; productRef = AC779C342EB808FC000794DB /* FirebaseAnalyticsIdentitySupport */; };
+		AC779C382EB8092F000794DB /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = AC779C372EB8092F000794DB /* GoogleSignIn */; };
+		AC779C3A2EB8092F000794DB /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = AC779C392EB8092F000794DB /* GoogleSignInSwift */; };
+		ACB4C91A2EB8149300EDF852 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = ACB4C9192EB8149300EDF852 /* FirebaseFirestore */; };
+		ACB4C91C2EB814B000EDF852 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = ACB4C91B2EB814B000EDF852 /* FirebaseAuth */; };
+		ACB4C91E2EB814B900EDF852 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = ACB4C91D2EB814B900EDF852 /* FirebaseStorage */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AC779BE82EB80505000794DB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AC779BD22EB80501000794DB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AC779BD92EB80501000794DB;
+			remoteInfo = Diggin;
+		};
+		AC779BF22EB80505000794DB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AC779BD22EB80501000794DB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AC779BD92EB80501000794DB;
+			remoteInfo = Diggin;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		AC779BDA2EB80501000794DB /* Diggin.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Diggin.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC779BE72EB80505000794DB /* DigginTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DigginTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC779BF12EB80505000794DB /* DigginUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DigginUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		AC779BDC2EB80501000794DB /* Diggin */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Diggin;
+			sourceTree = "<group>";
+		};
+		AC779BEA2EB80505000794DB /* DigginTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DigginTests;
+			sourceTree = "<group>";
+		};
+		AC779BF42EB80505000794DB /* DigginUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DigginUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AC779BD72EB80501000794DB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AC779C2F2EB808FC000794DB /* FirebaseAILogic in Frameworks */,
+				AC779C352EB808FC000794DB /* FirebaseAnalyticsIdentitySupport in Frameworks */,
+				AC779C3A2EB8092F000794DB /* GoogleSignInSwift in Frameworks */,
+				ACB4C91E2EB814B900EDF852 /* FirebaseStorage in Frameworks */,
+				AC779C2D2EB808FC000794DB /* FirebaseAI in Frameworks */,
+				ACB4C91C2EB814B000EDF852 /* FirebaseAuth in Frameworks */,
+				AC779C312EB808FC000794DB /* FirebaseAnalytics in Frameworks */,
+				ACB4C91A2EB8149300EDF852 /* FirebaseFirestore in Frameworks */,
+				AC779C332EB808FC000794DB /* FirebaseAnalyticsCore in Frameworks */,
+				AC779C382EB8092F000794DB /* GoogleSignIn in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC779BE42EB80505000794DB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC779BEE2EB80505000794DB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AC779BD12EB80501000794DB = {
+			isa = PBXGroup;
+			children = (
+				AC779BDC2EB80501000794DB /* Diggin */,
+				AC779BEA2EB80505000794DB /* DigginTests */,
+				AC779BF42EB80505000794DB /* DigginUITests */,
+				ACB4C9182EB8149300EDF852 /* Frameworks */,
+				AC779BDB2EB80501000794DB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AC779BDB2EB80501000794DB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AC779BDA2EB80501000794DB /* Diggin.app */,
+				AC779BE72EB80505000794DB /* DigginTests.xctest */,
+				AC779BF12EB80505000794DB /* DigginUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		ACB4C9182EB8149300EDF852 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AC779BD92EB80501000794DB /* Diggin */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AC779BFB2EB80505000794DB /* Build configuration list for PBXNativeTarget "Diggin" */;
+			buildPhases = (
+				AC779BD62EB80501000794DB /* Sources */,
+				AC779BD72EB80501000794DB /* Frameworks */,
+				AC779BD82EB80501000794DB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				AC779BDC2EB80501000794DB /* Diggin */,
+			);
+			name = Diggin;
+			packageProductDependencies = (
+				AC779C2C2EB808FC000794DB /* FirebaseAI */,
+				AC779C2E2EB808FC000794DB /* FirebaseAILogic */,
+				AC779C302EB808FC000794DB /* FirebaseAnalytics */,
+				AC779C322EB808FC000794DB /* FirebaseAnalyticsCore */,
+				AC779C342EB808FC000794DB /* FirebaseAnalyticsIdentitySupport */,
+				AC779C372EB8092F000794DB /* GoogleSignIn */,
+				AC779C392EB8092F000794DB /* GoogleSignInSwift */,
+				ACB4C9192EB8149300EDF852 /* FirebaseFirestore */,
+				ACB4C91B2EB814B000EDF852 /* FirebaseAuth */,
+				ACB4C91D2EB814B900EDF852 /* FirebaseStorage */,
+			);
+			productName = Diggin;
+			productReference = AC779BDA2EB80501000794DB /* Diggin.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AC779BE62EB80505000794DB /* DigginTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AC779BFE2EB80505000794DB /* Build configuration list for PBXNativeTarget "DigginTests" */;
+			buildPhases = (
+				AC779BE32EB80505000794DB /* Sources */,
+				AC779BE42EB80505000794DB /* Frameworks */,
+				AC779BE52EB80505000794DB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AC779BE92EB80505000794DB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AC779BEA2EB80505000794DB /* DigginTests */,
+			);
+			name = DigginTests;
+			packageProductDependencies = (
+			);
+			productName = DigginTests;
+			productReference = AC779BE72EB80505000794DB /* DigginTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AC779BF02EB80505000794DB /* DigginUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AC779C012EB80505000794DB /* Build configuration list for PBXNativeTarget "DigginUITests" */;
+			buildPhases = (
+				AC779BED2EB80505000794DB /* Sources */,
+				AC779BEE2EB80505000794DB /* Frameworks */,
+				AC779BEF2EB80505000794DB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AC779BF32EB80505000794DB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AC779BF42EB80505000794DB /* DigginUITests */,
+			);
+			name = DigginUITests;
+			packageProductDependencies = (
+			);
+			productName = DigginUITests;
+			productReference = AC779BF12EB80505000794DB /* DigginUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AC779BD22EB80501000794DB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					AC779BD92EB80501000794DB = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					AC779BE62EB80505000794DB = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = AC779BD92EB80501000794DB;
+					};
+					AC779BF02EB80505000794DB = {
+						CreatedOnToolsVersion = 26.0;
+						TestTargetID = AC779BD92EB80501000794DB;
+					};
+				};
+			};
+			buildConfigurationList = AC779BD52EB80501000794DB /* Build configuration list for PBXProject "Diggin" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AC779BD12EB80501000794DB;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				AC779C2B2EB808FC000794DB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				AC779C362EB8092F000794DB /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AC779BDB2EB80501000794DB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AC779BD92EB80501000794DB /* Diggin */,
+				AC779BE62EB80505000794DB /* DigginTests */,
+				AC779BF02EB80505000794DB /* DigginUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AC779BD82EB80501000794DB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC779BE52EB80505000794DB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC779BEF2EB80505000794DB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AC779BD62EB80501000794DB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC779BE32EB80505000794DB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC779BED2EB80505000794DB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AC779BE92EB80505000794DB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AC779BD92EB80501000794DB /* Diggin */;
+			targetProxy = AC779BE82EB80505000794DB /* PBXContainerItemProxy */;
+		};
+		AC779BF32EB80505000794DB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AC779BD92EB80501000794DB /* Diggin */;
+			targetProxy = AC779BF22EB80505000794DB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AC779BF92EB80505000794DB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AC779BFA2EB80505000794DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		AC779BFC2EB80505000794DB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Diggin/Diggin.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T8HKNB6699;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Diggin/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kylekim.Diggin;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AC779BFD2EB80505000794DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Diggin/Diggin.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T8HKNB6699;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Diggin/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kylekim.Diggin;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		AC779BFF2EB80505000794DB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kylekim.DigginTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Diggin.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Diggin";
+			};
+			name = Debug;
+		};
+		AC779C002EB80505000794DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kylekim.DigginTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Diggin.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Diggin";
+			};
+			name = Release;
+		};
+		AC779C022EB80505000794DB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kylekim.DigginUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Diggin;
+			};
+			name = Debug;
+		};
+		AC779C032EB80505000794DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kylekim.DigginUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Diggin;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AC779BD52EB80501000794DB /* Build configuration list for PBXProject "Diggin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC779BF92EB80505000794DB /* Debug */,
+				AC779BFA2EB80505000794DB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AC779BFB2EB80505000794DB /* Build configuration list for PBXNativeTarget "Diggin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC779BFC2EB80505000794DB /* Debug */,
+				AC779BFD2EB80505000794DB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AC779BFE2EB80505000794DB /* Build configuration list for PBXNativeTarget "DigginTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC779BFF2EB80505000794DB /* Debug */,
+				AC779C002EB80505000794DB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AC779C012EB80505000794DB /* Build configuration list for PBXNativeTarget "DigginUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC779C022EB80505000794DB /* Debug */,
+				AC779C032EB80505000794DB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AC779C2B2EB808FC000794DB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.5.0;
+			};
+		};
+		AC779C362EB8092F000794DB /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AC779C2C2EB808FC000794DB /* FirebaseAI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AC779C2B2EB808FC000794DB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAI;
+		};
+		AC779C2E2EB808FC000794DB /* FirebaseAILogic */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AC779C2B2EB808FC000794DB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAILogic;
+		};
+		AC779C302EB808FC000794DB /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AC779C2B2EB808FC000794DB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		AC779C322EB808FC000794DB /* FirebaseAnalyticsCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AC779C2B2EB808FC000794DB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsCore;
+		};
+		AC779C342EB808FC000794DB /* FirebaseAnalyticsIdentitySupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AC779C2B2EB808FC000794DB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsIdentitySupport;
+		};
+		AC779C372EB8092F000794DB /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AC779C362EB8092F000794DB /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		AC779C392EB8092F000794DB /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AC779C362EB8092F000794DB /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		ACB4C9192EB8149300EDF852 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AC779C2B2EB808FC000794DB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		ACB4C91B2EB814B000EDF852 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AC779C2B2EB808FC000794DB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		ACB4C91D2EB814B900EDF852 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AC779C2B2EB808FC000794DB /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = AC779BD22EB80501000794DB /* Project object */;
+}
